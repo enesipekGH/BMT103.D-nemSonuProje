@@ -1,0 +1,50 @@
+Ali Yilmaz 3.5 4.0 3.0
+Ayse Nur Demir 2.0 2.5 1.5
+Mehmet Can Kaya 3.0 3.0 2.5
+Zeynep Arslan 4.0 4.0 3.5
+Mustafa Kemal Aydin 2.5 3.0 2.0
+Elif Naz Celik 3.5 3.5 4.0
+Ahmet Sahin 1.5 2.0 2.5
+Fatma Yildiz 4.0 3.0 3.5
+Emre Can Ozkan 2.0 1.5 2.5
+Merve Koc 3.0 4.0 3.5
+Burak Kurt 2.5 2.0 3.0
+Selin Su Ozturk 4.0 3.5 4.0
+Yusuf Emre Aksoy 1.0 2.0 1.5
+Ece Yildirim 3.5 3.0 3.5
+Kerem Efe Polat 2.5 2.5 3.0
+Deniz Karaca 4.0 4.0 4.0
+Hakan Eren Dogan 2.0 3.0 2.5
+Gamze Aslan 3.0 3.5 3.0
+Omer Faruk Kilic 1.5 2.5 2.0
+Irem Nur Yalcin 3.5 4.0 3.5
+Cemil Tekin 2.0 2.0 2.5
+Buse Cetin 4.0 3.5 3.0
+Kaan Berk Gunes 3.0 2.5 3.5
+Sinem Tas 2.5 1.5 2.0
+Onur Can Bozkurt 3.5 3.0 2.5
+Dilara Aktas 4.0 3.5 4.0
+Serkan Bulut 1.5 2.0 1.5
+Melis Eda Keskin 3.0 3.5 3.0
+Tarik Avci 2.5 3.0 2.5
+Ceren Karatas 4.0 4.0 3.5
+Batuhan Alp Sari 2.0 2.5 3.0
+Esra Nur Turan 3.5 3.5 3.0
+Furkan Demirci 1.0 1.5 2.0
+Nisa Su Erdogan 4.0 3.0 3.5
+Volkan Ucar 2.5 2.0 2.5
+Pinar Coskun 3.5 4.0 3.5
+Arda Efe Kaplan 3.0 2.5 2.0
+Gizem Yavuz 2.0 3.0 2.5
+Alperen Kocak 4.0 3.5 4.0
+Zehra Betul Simsek 3.0 3.5 3.5
+Sefa Guven 1.5 2.0 2.5
+Yasemin Ozdemir 3.5 3.0 4.0
+Umut Can Bayraktar 2.5 2.5 2.0
+Aleyna Acar 4.0 3.5 3.0
+Mert Ali Kose 3.0 2.0 2.5
+Tugce Nur Yilmaz 3.5 4.0 3.5
+Baris Soylu 2.0 1.5 2.0
+Hilal Ozer 4.0 3.5 4.0
+Enes Ipek 3.5 3.5 4.0
+Eylül Naz Duman 2.5 3.0 2.5
